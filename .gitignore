@@ -1,0 +1,11 @@
+# Python & data files (not committed to repository)
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/
+*.zip
+*.csv
+*.parquet
+*.json
+!.vscode/
